@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>the n'Om journey Style Guide</title>
-<meta name="claude:search" content="An interactive brand style guide and design system for the n'Om journey (nomjourney.com), a kindness movement built around gifted clay figures with NFC chips. Readers browse the logo system, the nine-colour n'Om journey palette with copyable codes and harmonies, seven clan identities, typography with a live type tester, web UI components, woodland graphic elements and photography direction. Warm parchment pages, a row in every palette colour, darkened forest-photo rows, animated branch dividers and large fern, oak, sprig and laurel ornaments, a night-time globe with pulsing gold lights, IM Fell English headers, Barlow body and Fondamento quotes, and a line-drawn gnome mascot.">
+<meta name="claude:search" content="An interactive brand style guide and design system for the n'Om journey (nomjourney.com), a kindness movement built around gifted wool, hemp and clay figures, each with a QR code and an optional NFC chip. Readers browse the logo system, the nine-colour n'Om journey palette with copyable codes and harmonies, seven clan identities, typography with a live type tester, web UI components, woodland graphic elements and photography direction. Warm parchment pages, a row in every palette colour, darkened forest-photo rows, animated branch dividers and large fern, oak, sprig and laurel ornaments, a night-time globe with pulsing gold lights, IM Fell English headers, Barlow body and Fondamento quotes, and a line-drawn gnome mascot.">
 <meta name="description" content="the n'Om journey brand style guide and design system.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Fondamento:ital@0;1&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
 <style>
 /* VOICE  occasion: a flagship brand book, warm and wise, quietly mystical, a little bohemian
-   IDEA   a field journal kept by a steward in the woods: ink line drawings, pressed leaves, forest light, night-sky pages between daylight ones
+   IDEA   a field journal kept by a Companion in the woods: ink line drawings, pressed leaves, forest light, night-sky pages between daylight ones
    PICTURE the unaltered n'Om mascot at the centre of concentric NFC ripples, framed by a swaying fern, then a full-bleed hero image switcher
    COLOUR the n'Om journey palette: Parchment ground, a full-width row in every palette colour, Antique gold for the Hum
    TYPE   IM Fell English headers & subheaders + Barlow body + Fondamento pull quotes and testimonials
@@ -191,8 +191,8 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin:clamp(40px,5vw,64px) 0 8px}
 .mission{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .mission blockquote{margin:0;font:400 clamp(34px,4.6vw,60px)/1.04 var(--font-display);letter-spacing:-.02em}
 .mission .lead{font-size:var(--fs-lead);line-height:1.6;color:var(--ink-soft)}
-.steward{border-left:3px solid var(--gold);padding:4px 0 4px 20px;margin-top:22px}
-.steward p{margin:0;font:400 22px/1.35 var(--font-quote)}
+.companion-note{border-left:3px solid var(--gold);padding:4px 0 4px 20px;margin-top:22px}
+.companion-note p{margin:0;font:400 22px/1.35 var(--font-quote)}
 .values{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius-l);overflow:hidden;margin-top:12px}
 .values div{background:var(--bg);padding:22px 18px}
 .values b{display:block;font:400 26px/1.1 var(--font-display);margin-bottom:6px}
@@ -221,6 +221,14 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin:clamp(40px,5vw,64px) 0 8px}
 .lex div{padding:16px 18px;border-radius:var(--radius-m);border:1px solid var(--line);background:var(--card)}
 .lex b{font:400 22px var(--font-display);display:block;margin-bottom:4px}
 .lex span{font-size:14.5px;color:var(--ink-soft);line-height:1.5;display:block}
+ .roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+ .role{display:flex;flex-direction:column;gap:8px}
+ .role-badge{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font:600 13px var(--font-body);letter-spacing:.04em;padding:5px 12px 5px 9px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+ .role-badge i{width:10px;height:10px;border-radius:50%;background:var(--dot)}
+ .role h4{font-size:26px;margin:4px 0 0}
+ .role .who{font:italic 400 18px var(--font-display);color:var(--accent-ink)}
+ .role p{font-size:15px;color:var(--ink-soft);margin:0}
+ .role-note{font-size:14px;color:var(--ink-soft);margin:18px 0 0}
 
 /* ---------- 03 Logo ---------- */
 .lockups{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px}
@@ -352,20 +360,31 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin:clamp(40px,5vw,64px) 0 8px}
 .range-val{font-variant-numeric:tabular-nums;font-weight:600}
 
 /* ---------- 07 Components ---------- */
-.frame{border:1px solid var(--line);border-radius:var(--radius-l);overflow:hidden;background:var(--parchment);color:var(--slate);container-type:inline-size}
-.frame-bar{display:flex;gap:6px;padding:10px 14px;background:#E6DAC1;border-bottom:1px solid rgba(23,34,36,.08)}
+.frame{border:1px solid var(--line);border-radius:var(--radius-l);overflow:visible;position:relative;z-index:3;background:var(--parchment);color:var(--slate);container-type:inline-size}
+.frame-bar{display:flex;gap:6px;padding:10px 14px;border-radius:var(--radius-l) var(--radius-l) 0 0;background:#E6DAC1;border-bottom:1px solid rgba(23,34,36,.08)}
 .frame-bar i{width:10px;height:10px;border-radius:50%;background:rgba(23,34,36,.18)}
-.pnav{display:flex;align-items:center;gap:22px;padding:14px 22px}
+.pnav{display:flex;align-items:center;gap:14px;padding:14px 22px}
 .pnav .brand{display:flex;align-items:center;gap:10px;color:var(--olive);text-decoration:none;margin-right:auto}
 .pnav .brand .m{height:40px}
-.pnav .brand .wm{width:150px}
-.pnav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
-.pnav ul a{color:var(--slate);text-decoration:none;font-weight:500;font-size:15px;padding:6px 0;border-bottom:1.5px solid transparent}
-.pnav ul a:hover{border-bottom-color:var(--gold)}
-.pnav .login{color:var(--slate);font-weight:600;text-decoration:none;font-size:15px}
-.pnav .btn{min-height:42px;padding:0 20px;font-size:15px}
+.pnav .brand .wm{width:128px}
+.pnav ul{display:flex;gap:14px;list-style:none;margin:0;padding:0}
+.pnav ul a,.pnav .nav-dd>button{color:var(--slate);text-decoration:none;font:500 15px var(--font-body);padding:6px 0;border:0;border-bottom:1.5px solid transparent;background:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+ .pnav ul a:hover,.pnav .nav-dd>button:hover,.pnav .nav-dd.open>button{border-bottom-color:var(--gold)}
+ .pnav .nav-dd{position:relative}
+ .pnav .nav-dd>button svg{width:11px;height:11px;transition:transform .2s var(--ease-hum)}
+ .pnav .nav-dd.open>button svg{transform:rotate(180deg)}
+ .pnav .dd-menu{display:block;position:absolute;top:calc(100% + 10px);left:-16px;min-width:260px;padding:8px;background:#FBF7EF;border:1px solid rgba(23,34,36,.12);border-radius:var(--radius-m);box-shadow:0 18px 40px -18px rgba(23,34,36,.45);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s,transform .18s var(--ease-hum),visibility .18s;z-index:5}
+ .pnav .nav-dd.open .dd-menu{opacity:1;visibility:visible;transform:none}
+ .pnav .dd-menu li{display:block}
+ .pnav .dd-menu a{display:block;padding:9px 12px;border:0;border-radius:10px;font-size:14.5px;white-space:normal}
+ .pnav .dd-menu a small{display:block;font-size:12.5px;font-weight:400;color:#3A4446;margin-top:1px}
+ .pnav .dd-menu a:hover,.pnav .dd-menu a:focus-visible{background:rgba(167,186,119,.22)}
+ .pnav .dd-menu .lock{font:600 10.5px var(--font-body);letter-spacing:.08em;text-transform:uppercase;color:var(--olive);border:1px solid rgba(68,77,54,.35);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:1px}
+.pnav .login{color:var(--slate);font-weight:600;text-decoration:none;font-size:15px;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+ .pnav .login svg{width:18px;height:18px}
+.pnav .btn{min-height:42px;padding:0 16px;font-size:15px}
 .pnav .burger{display:none}
-@container (max-width:880px){.pnav ul{display:none}.pnav .burger{display:grid}}
+@container (max-width:990px){.pnav>ul{display:none}.pnav .burger{display:grid}}
 @container (max-width:480px){.pnav .login{display:none}.pnav .brand .wm{width:110px}.pnav{gap:10px;padding:12px 14px}.pnav .btn{padding:0 14px}}
 .burger{width:44px;height:44px;place-items:center;border-radius:12px;border:1px solid rgba(23,34,36,.15);background:none;cursor:pointer;color:var(--slate)}
 .btn-board{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
@@ -858,7 +877,7 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
 <aside class="side" id="side" aria-label="Chapters">
   <a class="side-brand" href="#hero">
     <span class="m" style="color:var(--mascot-ink)" aria-hidden="true"></span>
-    <span><b>the n'Om journey</b><small>Brand guidelines · v1.0</small></span>
+    <span><b>the n'Om journey</b><small>Brand guidelines · v1.1</small></span>
   </a>
   <nav>
     <ol class="toc" id="toc">
@@ -897,7 +916,7 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
         <h1 id="h-hero" class="hero-logo"><span class="wm" aria-hidden="true"></span><span class="sr">the n'Om journey</span></h1>
         <p class="tagline">Kindness travels<i>·</i>Building a global community of kindness</p>
         <p class="hero-copy">The visual and verbal system for the n'Om journey and its web property nomjourney.com: handcrafted n'Oms gifted from human to human, never sold, each one waking an app-free digital journey with a single tap.</p>
-        <div class="hero-meta"><span class="tag">Version 1.0</span><span class="tag">December 2026</span><span class="tag">For designers, developers &amp; storytellers</span></div>
+        <div class="hero-meta"><span class="tag">Version 1.1</span><span class="tag">Aligned with platform spec V4</span><span class="tag">December 2026</span><span class="tag">For designers, developers &amp; storytellers</span></div>
       </div>
       <div class="ripple-stage" id="rippleStage">
         <span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span>
@@ -941,7 +960,7 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
       <div>
         <p class="lead dropcap">At its heart, the n'Om journey is a global movement to help heal the planet by spreading love, kindness, generosity, joy and human connection. One person sees the goodness in another, acknowledges it, and passes them a n'Om.</p>
         <p>"Om" is the Hum: the steady, connected state that already lives in everyone. When we drift from it we feel static. n'Oms are gentle nudgers that help people clear the static and find their way back.</p>
-        <div class="steward"><p>You never own a n'Om. You are its steward until the moment comes to pass it forward.</p></div>
+        <div class="companion-note"><p>You never own a n'Om. You are its Companion, for as long as feels meaningful, until the moment comes to pass it forward.</p></div>
       </div>
     </div>
 
@@ -967,27 +986,41 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
 <section class="band" aria-labelledby="h-ways">
   <div class="wrap">
     <h3 class="sub" id="h-ways" style="margin-top:0">Three ways of giving</h3>
-    <p class="subnote">Every n'Om is tracked in the n'Om Database with its own number, so its journey can be followed on the map and in the Night Sky.</p>
+    <p class="subnote">The three vessels of giving. Every n'Om is tracked in the n'Om Database with its own number, so its journey can be followed on the World Map and in the Night Sky.</p>
     <div class="ways">
       <article class="card way">
         <div class="ic" style="background:var(--olive)"><svg width="30" height="30" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 40c2-10 4-20 10-30 3 4 2 8 0 10 6 4 10 12 10 20z"/><circle cx="24" cy="26" r="3"/><path d="M30 34c3-1 5-3 6-5M33 36c4-1 7-4 8-7"/></svg></div>
         <h4>p-n'Oms</h4><div class="kind">Physical</div>
-        <p>Handcrafted clay figures, each named and numbered, with an embedded NFC chip and QR code. Passed by hand at gatherings, depots and chance encounters, never sold.</p>
+        <p>Handcrafted wool, hemp or clay figures, each named and numbered, with a unique ID, a QR code and an optional NFC chip. Passed by hand at gatherings, n'Om Depots and chance encounters, never sold.</p>
         <span class="id">Kora · #014</span>
       </article>
       <article class="card way">
         <div class="ic" style="background:var(--sage)"><svg width="30" height="30" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="6" width="20" height="36" rx="4"/><path d="M21 37h6"/><path d="M19 22c2-6 4-9 6-11 1 3 0 4-1 5 3 2 5 5 5 9z"/></svg></div>
         <h4>e-n'Oms</h4><div class="kind">Electronic</div>
-        <p>Virtual n'Oms built from a library of accessories and sent on the site. Once built they never change, and only one human holds each one.</p>
+        <p>Virtual n'Oms that Stewards build from a library of traits and accessories and gift on the site. Once built they never change, and only one Companion holds each one at a time.</p>
         <span class="id">e-0142</span>
       </article>
       <article class="card way">
         <div class="ic" style="background:var(--plum)"><svg width="30" height="30" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M24 40S8 30 8 19a8 8 0 0 1 16-3 8 8 0 0 1 16 3c0 11-16 21-16 21z"/><path d="M17 22c3 0 4 3 7 3s4-3 7-3"/></svg></div>
-        <h4>Heart-n'Oms</h4><div class="kind">Energetic</div>
-        <p>For energetic encounters with no object at all. People write about the moment they felt the Hum pass between them, and it joins the sky.</p>
+        <h4>Heart n'Oms</h4><div class="kind">Energetic</div>
+        <p>For energetic encounters with no object at all. People write about the moment they felt the Hum pass between them, and it joins the Night Sky. Heart n'Oms never appear on the World Map.</p>
         <span class="id">h-0077</span>
       </article>
     </div>
+  </div>
+</section>
+
+<section class="band parchment" id="roles" aria-labelledby="h-roles">
+  <div class="wrap">
+    <h3 class="sub" id="h-roles" style="margin-top:0">Community roles</h3>
+    <p class="subnote">Who people are on nomjourney.com. Use these names exactly, in copy and in code. Roles can overlap: a Steward who holds a n'Om is also its Companion.</p>
+    <div class="roles">
+      <article class="card role"><span class="role-badge" style="--dot:var(--dusty-blue)"><i></i>Visitor</span><h4>Visitor</h4><div class="who">Not signed in</div><p>Explores the Movement, the live World Map and Night Sky, public stories and any n'Om's page. Draws one free Oracle card a day and can shop as a guest.</p></article>
+      <article class="card role"><span class="role-badge" style="--dot:var(--sage)"><i></i>Seeker</span><h4>Seeker</h4><div class="who">Free account, no n'Om right now</div><p>Has a n'Om Passport. Can request a n'Om, message Companions, log Heart n'Oms and look after past stories.</p></article>
+      <article class="card role"><span class="role-badge" style="--dot:var(--olive)"><i></i>Companion</span><h4>Companion</h4><div class="who">Currently with a n'Om</div><p>A status, not a membership. It begins with a claim and lasts as long as feels meaningful, with no time limit. Companions add stories and photos, hold the Certificate of Companionship and pass the n'Om forward.</p></article>
+      <article class="card role"><span class="role-badge" style="--dot:var(--gold)"><i></i>Steward</span><h4>Steward</h4><div class="who">Paying member · $3.69 a month</div><p>Sustains the movement. Unlocks e-n'Oms, 3-card Oracle spreads, physical deck readings, the daily Getting in the Hum draw, weekly letters and the DIY Maker Portal.</p></article>
+    </div>
+    <p class="role-note">Admins (the internal team) mint n'Oms, review stories and verify n'Om Depots. Never call someone who holds a n'Om a Steward: that word is reserved for paying members.</p>
   </div>
 </section>
 
@@ -996,7 +1029,7 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
   <div class="wrap">
     <h3 class="sr" id="h-greet">Signature greetings</h3>
     <div class="greet">
-      <div><q>Greetings, friend.</q><div class="who">n'Om to n'Om</div><p>How one n'Om greets another, and how the site opens a returning steward's page.</p></div>
+      <div><q>Greetings, friend.</q><div class="who">n'Om to n'Om</div><p>How one n'Om greets another, and how the n'Om Passport welcomes someone back.</p></div>
       <div><q>Well, hello there.</q><div class="who">A human receiving a n'Om</div><p>The first words after a tap. Warm, a little surprised, like meeting someone who has been expecting you.</p></div>
     </div>
   </div>
@@ -1032,10 +1065,13 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
       <div><b>the n'Om journey</b><span>The venture's name. Always lowercase except the capital O, even at the start of a sentence or headline. Its web property is nomjourney.com, also all lowercase.</span></div>
       <div><b>n'Om</b><span>Lowercase n, apostrophe, capital O, lowercase m, even at the start of a sentence. Plural n'Oms. Write "a n'Om", never "an".</span></div>
       <div><b>The Hum</b><span>The connected state within everyone. Capital H. Its opposite is static, always lowercase.</span></div>
-      <div><b>Steward</b><span>Someone caring for a n'Om until it moves on. Never "owner" or "collector".</span></div>
-      <div><b>Seeker</b><span>A member without a n'Om yet who has shared their story in the Story Hub.</span></div>
-      <div><b>n'Om Depot</b><span>A partner business (bookstore, yoga studio, health food shop) where n'Oms change hands.</span></div>
-      <div><b>Night Sky</b><span>The live starfield on nomjourney.com. Each gifted n'Om adds a star after a 7-second shooting star.</span></div>
+      <div><b>Companion</b><span>Someone currently with a n'Om, for as long as feels meaningful. Capital C. Never "owner", "keeper" or "collector", and never "Steward".</span></div>
+      <div><b>Steward</b><span>A paying member ($3.69 a month) who sustains the movement. Capital S. Reserved for members only.</span></div>
+      <div><b>Seeker</b><span>A free member without a n'Om right now. Seekers can request a n'Om and log Heart n'Oms.</span></div>
+      <div><b>n'Om Passport</b><span>A member's signed-in home: their n'Om, stories, messages, membership and privacy. Never "dashboard" or "account" in copy.</span></div>
+      <div><b>The Companion Pledge</b><span>The promise signed before a first claim: a n'Om is never owned and is meant to travel freely.</span></div>
+      <div><b>n'Om Depot</b><span>A verified partner sanctuary (café, yoga studio, bookstore) where n'Oms are dropped off and picked up.</span></div>
+      <div><b>Night Sky</b><span>Also called the Universe of Giving: the live starfield on nomjourney.com. Each handoff adds a star after a 7-second shooting star.</span></div>
     </div>
   </div>
 </section>
@@ -1157,7 +1193,7 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
       <span class="label">The pairing in use</span>
       <h4 class="pp-h">Stories from the road</h4>
       <p class="pp-sub">Chapter three · The café table</p>
-      <p>Each physical n'Om is a handcrafted clay figure, freely given from one person to another. As it travels, the stories of why it was passed forward become part of a growing tapestry of human goodness.</p>
+      <p>Each physical n'Om is a handcrafted wool, hemp or clay figure, freely given from one person to another. As it travels, the stories of why it was passed forward become part of a growing tapestry of human goodness.</p>
       <blockquote>“She left it on my café table with a note: you looked like you needed a friend today.”</blockquote>
     </div>
 
@@ -1203,31 +1239,31 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
 <!-- ================= 07 UI ================= -->
 <section class="chapter band parchment" id="ui" aria-labelledby="h-ui">
   <div class="wrap">
-    <header class="chap"><span class="no">07</span><h2 id="h-ui">Web UI components &amp; pattern library</h2><p>Live components modelled on the nomjourney.com home page wireframe. Everything here is built from the tokens above.</p></header>
+    <header class="chap"><span class="no">07</span><h2 id="h-ui">Web UI components &amp; pattern library</h2><p>Live components modelled on the nomjourney.com home page wireframe and the V4 platform architecture. Everything here is built from the tokens above.</p></header>
 
     <h3 class="sub" style="margin-top:0">Home page blueprint</h3>
-    <p class="subnote">The row order from the home page wireframe, NAV to FOOTER (the wireframe has no R7). Each row links to its component in this guide.</p>
+    <p class="subnote">The row order from the home page wireframe, NAV to FOOTER (the wireframe has no R7). Each row links to its component in this guide; the site's pages and routes follow the V4 platform architecture spec.</p>
     <ol class="blueprint">
-      <li><a href="#c-nav"><b>NAV</b><span>Primary navigation · Map, Night Sky, Products, About, Resources, Login, Gift</span></a></li>
+      <li><a href="#c-nav"><b>NAV</b><span>Primary navigation · The Movement, Explore, Give &amp; Receive, Oracle, Stories, Shop · n'Om Passport / Sign In · Gift a n'Om</span></a></li>
       <li><a href="#heroSwitcher"><b>R1</b><span>Hero · “A global community to heal the planet. Spread the love.” · Engage with the world of n'Oms</span></a></li>
       <li><a href="#c-tap"><b>R2</b><span>Tap to awaken · “Made to be given. Awakened by touch.” · Gift a n'Om, Received a n'Om?</span></a></li>
       <li><a href="#c-core"><b>R3</b><span>Core experiences · Anatomy of a n'Om, Ask a n'Om, n'Om Digital Decks</span></a></li>
-      <li><a href="#universe"><b>R4</b><span>The living universe · n'Om Map and n'Om Night Sky</span></a></li>
-      <li><a href="#c-ask"><b>R5</b><span>Ask for a n'Om · e-n'Oms</span></a></li>
+      <li><a href="#universe"><b>R4</b><span>The living universe · World Map and Universe of Giving (Night Sky)</span></a></li>
+      <li><a href="#c-ask"><b>R5</b><span>Request a n'Om · e-n'Oms</span></a></li>
       <li><a href="#c-ethos"><b>R6</b><span>The Gifting Ethos · Choose, Gift, Tap &amp; Awaken</span></a></li>
-      <li><a href="#c-products"><b>R8</b><span>Products · n'Oms, The Book, Card Decks, Swag</span></a></li>
-      <li><a href="#c-about"><b>R9</b><span>Magic Instigators (About Us) · Curated Resources</span></a></li>
-      <li><a href="#c-footer"><b>FOOTER</b><span>No App Required, Built-In NFC, Phone-Only · Edition Ledger, Tap Guide, Login, contact · © copyright</span></a></li>
+      <li><a href="#c-products"><b>R8</b><span>Shop · n'Oms (never sold), The Book of the n'Oms, Card Decks, Pins &amp; Apparel</span></a></li>
+      <li><a href="#c-about"><b>R9</b><span>Magic Instigators (About Us &amp; Why Now?) · Curated Resources</span></a></li>
+      <li><a href="#c-footer"><b>FOOTER</b><span>No App Required, Built-In NFC, Phone-Only · Privacy, Terms, Cookie Preferences, Your Privacy Choices, Contact &amp; Depot Inquiries · © copyright</span></a></li>
     </ol>
 
     <h3 class="sub" id="c-nav">Primary navigation bar</h3>
-    <p class="subnote">Resize the window: below 880px the links fold behind a menu button.</p>
+    <p class="subnote">Six links, four with dropdowns, plus the n'Om Passport / Sign In utility on the right (signed out, it opens sign-in; signed in, the n'Om Passport). Hover, click or tab to open a dropdown; Esc closes it. Below about 990px the links fold behind a menu button. Items marked Steward need a paid membership.</p>
     <div class="frame">
       <div class="frame-bar"><i></i><i></i><i></i></div>
       <nav class="pnav" aria-label="Example site navigation">
         <a class="brand" href="#ui" aria-label="NomJourney home"><span class="m"></span><span class="wm"></span></a>
-        <ul><li><a href="#ui">Map</a></li><li><a href="#ui">Night Sky</a></li><li><a href="#ui">Products</a></li><li><a href="#ui">About</a></li><li><a href="#ui">Resources</a></li></ul>
-        <a class="login" href="#ui">Login</a>
+        <ul><li class="nav-dd"><button type="button" aria-expanded="false" aria-controls="dd1">The Movement <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><ul class="dd-menu" id="dd1"><li><a href="#ui">What is the n'Om journey?<small>The Hum, static, and why a n'Om is never owned</small></a></li><li><a href="#ui">The Seven Clans<small>Rooted, Flowing, Wandering, Glowing, Humming, Wildings, Spirited</small></a></li><li><a href="#ui">About Us &amp; Why Now?<small>The founding story, mission and resources</small></a></li></ul></li><li class="nav-dd"><button type="button" aria-expanded="false" aria-controls="dd2">Explore <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><ul class="dd-menu" id="dd2"><li><a href="#ui">World Map<small>Active n'Oms and n'Om Depots</small></a></li><li><a href="#ui">Universe of Giving<small>The Night Sky, shooting stars and Heart n'Oms</small></a></li></ul></li><li class="nav-dd"><button type="button" aria-expanded="false" aria-controls="dd3">Give &amp; Receive <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><ul class="dd-menu" id="dd3"><li><a href="#ui">Register or Release a n'Om<small>Claim, add your story, pass it forward</small></a></li><li><a href="#ui">Send a Heart n'Om<small>Log an act of kindness in the Night Sky</small></a></li><li><a href="#ui">Request a n'Om &amp; Depots<small>Find a n'Om Depot or ask for a n'Om</small></a></li><li><a href="#ui">DIY Maker Portal<span class="lock">Steward</span><small>Guides, the Maker's Intention, tag approval</small></a></li></ul></li><li class="nav-dd"><button type="button" aria-expanded="false" aria-controls="dd4">Oracle <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><ul class="dd-menu" id="dd4"><li><a href="#ui">Daily Card &amp; 3-Card Spreads<small>One free card a day; spreads for Stewards</small></a></li><li><a href="#ui">Ask a n'Om<small>A reflection, not a prediction</small></a></li><li><a href="#ui">Physical Deck Companion<span class="lock">Steward</span><small>Readings for your printed deck, and the Daily Hum</small></a></li></ul></li><li><a href="#ui">Stories</a></li><li><a href="#ui">Shop</a></li></ul>
+        <a class="login" href="#ui"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><circle cx="12" cy="10" r="2.6"/><path d="M8.5 16.5c1-1.8 2.2-2.6 3.5-2.6s2.5.8 3.5 2.6"/></svg>n'Om Passport</a>
         <a class="btn btn-primary" href="#ui">Gift a n'Om</a>
         <button class="burger" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       </nav>
@@ -1252,7 +1288,7 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
 
     <h3 class="sub" id="c-tap">Tap to awaken · feature row</h3>
     <div class="card tapr">
-      <div><h4>Made to be given.<br>Awakened by touch.</h4><p>Hold any phone near a n'Om. Its journey opens in the browser: who has held it, where it has been, and the stories passed along with it. No app, no account.</p>
+      <div><h4>Made to be given.<br>Awakened by touch.</h4><p>Hold any phone near a n'Om. Its journey opens in the browser: who has held it, where it has been, and the stories passed along with it. No app needed, and no account just to look. Sign in when you're ready to claim it.</p>
         <div class="tapr-ctas"><a class="btn btn-primary" href="#ui">Gift a n'Om</a><a class="btn btn-ghost" href="#ui">Received a n'Om? <span class="arr">→</span></a></div></div>
       <div class="tapr-vis" aria-hidden="true"><span class="tap-glow"></span><span class="m tap-m"></span>
         <svg class="tap-phone" viewBox="0 0 230 260" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-16 92 120)"><rect x="50" y="30" width="84" height="156" rx="16" fill="var(--card)"/><rect x="58" y="46" width="68" height="122" rx="6" stroke-opacity=".4"/><path d="M80 38h24"/><circle cx="92" cy="96" r="9" stroke-opacity=".55"/><circle cx="92" cy="96" r="17" stroke-opacity=".3"/><path d="M72 130h40M76 140h32" stroke-opacity=".45"/></g><path class="nfc-arc a1" d="M162 82c9 9 9 24 0 33"/><path class="nfc-arc a2" d="M176 70c15 15 15 42 0 57"/><path class="nfc-arc a3" d="M190 58c21 21 21 60 0 81"/></svg>
@@ -1272,7 +1308,7 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
           <span class="callout r" style="left:50%;top:87%"><span class="dot"></span>Edition #014</span>
         </div>
         <h4>Anatomy of a n'Om</h4>
-        <p>Every figure is shaped by hand, so no two match. The chip sits in the base; the edition number is stamped underneath.</p>
+        <p>Every figure is shaped by hand, so no two match. The optional NFC chip sits in the base; the QR code and edition number are underneath.</p>
         <a class="btn btn-ghost" href="#ui">Explore anatomy <span class="arr">→</span></a>
       </article>
       <article class="card">
@@ -1287,7 +1323,7 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
       <article class="card">
         <div class="vis deck" id="deck" role="button" tabindex="0" aria-label="Draw a card"></div>
         <h4>n'Om digital decks</h4>
-        <p>Draw from the 108-card inspiration deck: thoughts, words and practices to reduce static. Click the deck to draw.</p>
+        <p>Draw one free card a day from the 108-card inspiration deck: thoughts, words and practices to reduce static. Stewards can lay out 3-card spreads. Click the deck to draw.</p>
         <a class="btn btn-ghost" href="#ui">Draw a card <span class="arr">→</span></a>
       </article>
     </div>
@@ -1303,11 +1339,11 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
     <div class="universe">
       <article class="uni map">
         <div class="vis" id="mapVis"><canvas id="globe" role="img" aria-label="A night-time globe slowly turning, with pulsing gold lights where n'Oms live"></canvas><span class="globe-hint">Drag to turn the world</span><ul class="sr" id="pinList"></ul></div>
-        <div class="txt"><h4>n'Om Map</h4><p>A night-time Earth, slowly turning in deep space. Every gold light is a n'Om with a steward right now, breathing on a 3-second cycle. A dotted gold arc traces one n'Om's journey from steward to steward. Hover or tap a light for its story.</p><a class="btn btn-ghost" href="#ui">View map <span class="arr">→</span></a></div>
+        <div class="txt"><h4>World Map</h4><p>A zoomable night-time Earth. Every gold light is a n'Om with a Companion right now, placed at city level and breathing on a 3-second cycle. When a n'Om moves on, its light moves with it; past stops leave no lights. Verified n'Om Depots have their own marker, and Heart n'Oms never appear here. A dotted gold arc traces one n'Om's journey from Companion to Companion. Hover or tap a light for its story.</p><a class="btn btn-ghost" href="#ui">View map <span class="arr">→</span></a></div>
       </article>
       <article class="uni sky">
         <div class="vis" id="skyVis" aria-label="Night sky with twinkling stars and two n'Om journey constellations"><svg class="constel" viewBox="0 0 500 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="rgba(191,160,99,.55)" stroke-width=".9" stroke-dasharray="3 4"><path d="M90 190L140 150L188 128L232 160L270 140"/><path d="M318 96L352 150L398 168L440 136M398 168L414 214"/></g><g fill="#EFE4CE"><circle cx="90" cy="190" r="2.4"/><circle cx="140" cy="150" r="3"/><circle cx="188" cy="128" r="2.2"/><circle cx="232" cy="160" r="3.2"/><circle cx="270" cy="140" r="2.2"/><circle cx="318" cy="96" r="3"/><circle cx="352" cy="150" r="2.4"/><circle cx="398" cy="168" r="3.4"/><circle cx="440" cy="136" r="2.2"/><circle cx="414" cy="214" r="2.6"/></g></svg><span class="shoot"></span><span class="newstar"></span></div>
-        <div class="txt"><h4>n'Om Night Sky</h4><p>Every gifted n'Om adds a star. Seven seconds after a gift, a shooting star crosses the sky and settles into place. Each n'Om's stars join into its own constellation.</p><a class="btn btn-ghost" href="#ui">Enter the Night Sky <span class="arr">→</span></a></div>
+        <div class="txt"><h4>Universe of Giving</h4><p>The Night Sky. Seven seconds after each handoff, a shooting star crosses the sky and settles into place; every n'Om with a Companion glows as a star, and Heart n'Oms appear as luminous blips. Only active n'Oms shine. Select one to trace its journey as a faint constellation.</p><a class="btn btn-ghost" href="#ui">Enter the Night Sky <span class="arr">→</span></a></div>
       </article>
     </div>
   </div>
@@ -1315,11 +1351,11 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
 
 <section class="band" id="c-ask" aria-labelledby="h-r5">
   <div class="wrap">
-    <h3 class="sub" id="h-r5" style="margin-top:0">Ask for a n'Om &amp; e-n'Oms · 2-column</h3>
-    <p class="subnote">Two ways in for people who don't hold a n'Om yet.</p>
+    <h3 class="sub" id="h-r5" style="margin-top:0">Request a n'Om &amp; e-n'Oms · 2-column</h3>
+    <p class="subnote">Two ways in: Seekers can request a n'Om, and Stewards can create e-n'Oms to gift.</p>
     <div class="r5">
-      <article class="card r5c"><div class="r5i"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="28" width="56" height="72" rx="4" transform="rotate(-9 46 64)" fill="var(--card)"/><rect x="50" y="26" width="56" height="72" rx="4" transform="rotate(8 78 62)" fill="var(--card)"/><rect x="32" y="18" width="58" height="76" rx="4" fill="var(--card)"/><rect x="44" y="28" width="34" height="30" rx="2" stroke-opacity=".7"/><circle cx="61" cy="39" r="5"/><path d="M52 55c2-6 5-8 9-8s7 2 9 8"/><path d="M42 68h38M42 76h38M42 84h24" stroke-opacity=".6"/></svg></div><div><h4>Ask for a n'Om</h4><p>Tell us about someone whose goodness deserves to be seen, or why a n'Om should find its way to you. Every request is read by a person; none are sold or ranked.</p><a class="btn btn-ghost" href="#ui">Share your story <span class="arr">→</span></a></div></article>
-      <article class="card r5c"><div class="r5i"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M60 102S14 74 14 42a22 22 0 0 1 46-8 22 22 0 0 1 46 8c0 32-46 60-46 60z" fill="var(--lime)" fill-opacity=".38"/></svg><span class="m heart-m"></span></div><div><h4>e-n'Oms</h4><p>Build a virtual n'Om from a library of accessories and send it on its way. Once built it never changes, and only one human holds it at a time.</p><a class="btn btn-ghost" href="#ui">Build an e-n'Om <span class="arr">→</span></a></div></article>
+      <article class="card r5c"><div class="r5i"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="28" width="56" height="72" rx="4" transform="rotate(-9 46 64)" fill="var(--card)"/><rect x="50" y="26" width="56" height="72" rx="4" transform="rotate(8 78 62)" fill="var(--card)"/><rect x="32" y="18" width="58" height="76" rx="4" fill="var(--card)"/><rect x="44" y="28" width="34" height="30" rx="2" stroke-opacity=".7"/><circle cx="61" cy="39" r="5"/><path d="M52 55c2-6 5-8 9-8s7 2 9 8"/><path d="M42 68h38M42 76h38M42 84h24" stroke-opacity=".6"/></svg></div><div><h4>Request a n'Om</h4><p>Tell us about someone whose goodness deserves to be seen, or why a n'Om should find its way to you. Every request is read by a person; none are sold or ranked. Companions ready to pass one forward can reply in private messages, with no email or phone number shared.</p><a class="btn btn-ghost" href="#ui">Share your story <span class="arr">→</span></a></div></article>
+      <article class="card r5c"><div class="r5i"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M60 102S14 74 14 42a22 22 0 0 1 46-8 22 22 0 0 1 46 8c0 32-46 60-46 60z" fill="var(--lime)" fill-opacity=".38"/></svg><span class="m heart-m"></span></div><div><h4>e-n'Oms</h4><p>Stewards build a virtual n'Om from a library of traits and accessories and gift it on its way. Once built it never changes, and only one Companion holds it at a time.</p><a class="btn btn-ghost" href="#ui">Build an e-n'Om <span class="arr">→</span></a></div></article>
     </div>
   </div>
 </section>
@@ -1344,18 +1380,18 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
 
 <section class="band parchment" id="c-products" aria-labelledby="h-r8">
   <div class="wrap">
-    <h3 class="sub" id="h-r8" style="margin-top:0">Products · 4-column</h3>
-    <p class="subnote">Things that carry the movement further. n'Oms themselves are never sold, so their card leads to gifting, not a checkout.</p>
+    <h3 class="sub" id="h-r8" style="margin-top:0">Shop · 4-column</h3>
+    <p class="subnote">Things that carry the movement further, printed on demand. n'Oms themselves are never sold, so their card leads to gifting, not a checkout.</p>
     <div class="prods">
       <article class="card prod"><div class="ico"><span class="m"></span></div><h4>n'Oms</h4><p>Handcrafted, named and numbered. Gifted from human to human, never sold.</p><a class="btn btn-ghost" href="#ui">How gifting works <span class="arr">→</span></a></article>
-      <article class="card prod"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13c6-2 11-2 16 1v25c-5-3-10-3-16-1z"/><path d="M40 13c-6-2-11-2-16 1v25c5-3 10-3 16-1z"/><path d="M12 19c3-1 6-1 8 0M12 24c3-1 6-1 8 0" stroke-opacity=".6"/></svg></div><h4>The Book</h4><p>The story of the n'Oms and the Hum, told in ink and watercolour.</p><a class="btn btn-ghost" href="#ui">Read a chapter <span class="arr">→</span></a></article>
-      <article class="card prod"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18l16-7 16 7-16 7z"/><path d="M8 18v14l16 7 16-7V18"/><path d="M24 25v14"/><path d="M16 14.5l16 7" stroke-opacity=".5"/></svg></div><h4>Card Decks</h4><p>The 108-card inspiration deck of thoughts, words and practices, in print and digital.</p><a class="btn btn-ghost" href="#ui">Draw a card <span class="arr">→</span></a></article>
-      <article class="card prod"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l7-5h4a4.5 4.5 0 0 0 9 0h4l7 5-4 6-3-2v20H13V19l-3 2z"/><path d="M33 26h9l2 15H31z" fill="var(--card)"/><path d="M35 26c0-4 5-4 5 0"/></svg></div><h4>Swag</h4><p>Organic tees and totes that start conversations about kindness.</p><a class="btn btn-ghost" href="#ui">Browse swag <span class="arr">→</span></a></article>
+      <article class="card prod"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13c6-2 11-2 16 1v25c-5-3-10-3-16-1z"/><path d="M40 13c-6-2-11-2-16 1v25c5-3 10-3 16-1z"/><path d="M12 19c3-1 6-1 8 0M12 24c3-1 6-1 8 0" stroke-opacity=".6"/></svg></div><h4>The Book of the n'Oms</h4><p>The story of the n'Oms and the Hum, told in ink and watercolour.</p><a class="btn btn-ghost" href="#ui">Read a chapter <span class="arr">→</span></a></article>
+      <article class="card prod"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18l16-7 16 7-16 7z"/><path d="M8 18v14l16 7 16-7V18"/><path d="M24 25v14"/><path d="M16 14.5l16 7" stroke-opacity=".5"/></svg></div><h4>Card Decks</h4><p>The Oracle deck and the Getting in the Hum deck, in print to hold and digital to draw.</p><a class="btn btn-ghost" href="#ui">Shop the decks <span class="arr">→</span></a></article>
+      <article class="card prod"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l7-5h4a4.5 4.5 0 0 0 9 0h4l7 5-4 6-3-2v20H13V19l-3 2z"/><path d="M33 26h9l2 15H31z" fill="var(--card)"/><path d="M35 26c0-4 5-4 5 0"/></svg></div><h4>Pins &amp; Apparel</h4><p>The official n'Om enamel pin, plus Kindness Travels and Get in the Hum tees, hoodies, mugs and more.</p><a class="btn btn-ghost" href="#ui">Browse the shop <span class="arr">→</span></a></article>
     </div>
 
     <h3 class="sub" id="c-about">Magic Instigators &amp; Curated Resources · 2-column</h3>
     <div class="r9">
-      <article class="card r9c"><div><h4>Magic Instigators</h4><div class="r9k">About us</div><p>The people who started the n'Om journey, and the stewards, makers and depot partners who keep it moving.</p><a class="btn btn-ghost" href="#ui">Meet the instigators <span class="arr">→</span></a></div><div class="r9i" aria-hidden="true"><svg viewBox="0 0 150 110" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="46" r="11" fill="var(--card)"/><path d="M11.3 83.4c0-17.6 8.8-23.1 18.7-23.1s18.7 .5 18.7 23.1" fill="var(--card)"/><circle cx="120" cy="46" r="11" fill="var(--card)"/><path d="M101.3 83.4c0-17.6 8.8-23.1 18.7-23.1s18.7 .5 18.7 23.1" fill="var(--card)"/><circle cx="56" cy="40" r="12.5" fill="var(--card)"/><path d="M34.75 82.5c0-20.0 10.0-26.25 21.25-26.25s21.25 .5 21.25 26.25" fill="var(--card)"/><circle cx="94" cy="40" r="12.5" fill="var(--card)"/><path d="M72.75 82.5c0-20.0 10.0-26.25 21.25-26.25s21.25 .5 21.25 26.25" fill="var(--card)"/><circle cx="75" cy="52" r="14" fill="var(--card)"/><path d="M51.2 99.6c0-22.400000000000002 11.200000000000001-29.400000000000002 23.8-29.400000000000002s23.8 .5 23.8 29.400000000000002" fill="var(--card)"/></svg></div></article>
+      <article class="card r9c"><div><h4>Magic Instigators</h4><div class="r9k">About us &amp; why now</div><p>The people who started the n'Om journey, and the Companions, Stewards, makers and n'Om Depot partners who keep it moving.</p><a class="btn btn-ghost" href="#ui">Meet the instigators <span class="arr">→</span></a></div><div class="r9i" aria-hidden="true"><svg viewBox="0 0 150 110" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="46" r="11" fill="var(--card)"/><path d="M11.3 83.4c0-17.6 8.8-23.1 18.7-23.1s18.7 .5 18.7 23.1" fill="var(--card)"/><circle cx="120" cy="46" r="11" fill="var(--card)"/><path d="M101.3 83.4c0-17.6 8.8-23.1 18.7-23.1s18.7 .5 18.7 23.1" fill="var(--card)"/><circle cx="56" cy="40" r="12.5" fill="var(--card)"/><path d="M34.75 82.5c0-20.0 10.0-26.25 21.25-26.25s21.25 .5 21.25 26.25" fill="var(--card)"/><circle cx="94" cy="40" r="12.5" fill="var(--card)"/><path d="M72.75 82.5c0-20.0 10.0-26.25 21.25-26.25s21.25 .5 21.25 26.25" fill="var(--card)"/><circle cx="75" cy="52" r="14" fill="var(--card)"/><path d="M51.2 99.6c0-22.400000000000002 11.200000000000001-29.400000000000002 23.8-29.400000000000002s23.8 .5 23.8 29.400000000000002" fill="var(--card)"/></svg></div></article>
       <article class="card r9c rev"><div class="r9i" aria-hidden="true"><svg viewBox="0 0 120 110" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 14h30l12 12v64H16z" fill="var(--card)"/><path d="M46 14v12h12M26 44h22M26 54h22M26 64h22M26 74h14" /><path d="M64 22h30l12 12v64H64z" fill="var(--card)"/><path d="M94 22v12h12"/><path d="M80 66l10-10M78 60l-3 3a5 5 0 0 0 7 7l3-3M92 62l3-3a5 5 0 0 0-7-7l-3 3"/></svg></div><div><h4>Curated Resources</h4><div class="r9k">Reading, practices &amp; links</div><p>Books, practices and links for clearing the static and finding the Hum, chosen by the community.</p><a class="btn btn-ghost" href="#ui">Explore resources <span class="arr">→</span></a></div></article>
     </div>
   </div>
@@ -1366,10 +1402,10 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
     <h3 class="sub" id="h-assure" style="margin:0 0 20px">Site footer · assurance bar &amp; links</h3>
     <div class="assure">
       <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M5 19L19 5"/></svg>No app required</div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 8a6 6 0 0 1 0 8M11.5 5.5a10 10 0 0 1 0 13M4.5 10.5a2.5 2.5 0 0 1 0 3"/></svg>Built-in NFC</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 8a6 6 0 0 1 0 8M11.5 5.5a10 10 0 0 1 0 13M4.5 10.5a2.5 2.5 0 0 1 0 3"/></svg>Scan or tap</div>
       <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Phone-only experience</div>
     </div>
-    <nav class="sf-links" aria-label="Example footer links"><a href="#ui">Edition Ledger</a><a href="#ui">Tap Guide</a><a href="#ui">Login</a><a href="#ui">love@nomjourney.com</a></nav>
+    <nav class="sf-links" aria-label="Example footer links"><a href="#ui">Privacy Policy</a><a href="#ui">Terms of Service</a><a href="#ui">Cookie Preferences</a><a href="#ui">Your Privacy Choices</a><a href="#ui">Contact &amp; Depot Inquiries</a><a href="#ui">love@nomjourney.com</a></nav>
     <small class="sf-copy">© 2026 the n'Om journey · nomjourney.com</small>
   </div>
 </section>
@@ -1426,11 +1462,11 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
         <figcaption><b>Story card</b>A corner leaf mark tops the card; a whisper twig separates the quote from its details.<div class="uses"><span class="tag">Corner leaf mark</span><span class="tag">Whisper twig</span></div></figcaption></figure>
       <figure class="iu"><div class="stage" style="background:#F8F3E8"><div class="mk-open"><div class="ov">The Movement</div><h5>The world needs more positive energy</h5><span class="brw" data-br="trail" data-n="6" data-w="400"></span><p>One person sees the goodness in another, acknowledges it, and shares a n'Om. That is the whole idea.</p></div></div>
         <figcaption><b>Page or chapter opener</b>An asymmetric trailing branch runs out from under a left-aligned headline, ending past the text edge.<div class="uses"><span class="tag">Asymmetric trailing branch</span></div></figcaption></figure>
-      <figure class="iu"><div class="stage" style="background:var(--plum)"><div class="mk-cert"><div class="t">Certificate of</div><h5>Stewardship</h5><span class="rule" data-br="rule" data-n="3" data-w="300"></span><div class="nm">Amara Okafor</div><small>is hereby recognised as a Steward of the n'Oms, caring for Kora #014 until it is time to pass it on.</small><svg class="seal" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="48" cy="48" r="40"/><circle cx="48" cy="48" r="34" stroke-dasharray="0.1 5"/><path d="M30 62 C40 54 50 44 62 32"/><path d="M42 52 c-6 -2 -9 -6 -9 -11 M52 42 c5 1 9 5 10 10"/><path d="M62 32 c3 -6 8 -8 12 -7 c-2 5 -7 8 -12 7z" fill="currentColor" fill-opacity=".3"/></svg></div></div>
-        <figcaption><b>Certificate of stewardship</b>A centred woodland rule under the title and a gold twig emblem as the seal. Also works as the social badge.<div class="uses"><span class="tag">Centred woodland rule</span><span class="tag">Twig emblem</span></div></figcaption></figure>
-      <figure class="iu"><div class="stage" style="background:linear-gradient(160deg,#E3E6D2,#EFE4CE)"><div class="mk-phone"><div class="scr"><span class="m"></span><div class="hi">Well, hello there.</div><h5>I'm Kora, #014</h5><span class="brw" data-br="vine" data-n="3" data-w="220"></span><div class="st">3 stewards · 2 countries · 1 star in the sky</div><div class="b">Follow my journey</div></div></div></div>
+      <figure class="iu"><div class="stage" style="background:var(--plum)"><div class="mk-cert"><div class="t">Certificate of</div><h5>Companionship</h5><span class="rule" data-br="rule" data-n="3" data-w="300"></span><div class="nm">Amara Okafor</div><small>is hereby recognised as a Companion of the n'Oms, caring for Kora #014 for as long as feels meaningful, until it is time to pass it on.</small><svg class="seal" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="48" cy="48" r="40"/><circle cx="48" cy="48" r="34" stroke-dasharray="0.1 5"/><path d="M30 62 C40 54 50 44 62 32"/><path d="M42 52 c-6 -2 -9 -6 -9 -11 M52 42 c5 1 9 5 10 10"/><path d="M62 32 c3 -6 8 -8 12 -7 c-2 5 -7 8 -12 7z" fill="currentColor" fill-opacity=".3"/></svg></div></div>
+        <figcaption><b>Certificate of Companionship</b>A centred woodland rule under the title and a gold twig emblem as the seal. Also works as the social badge.<div class="uses"><span class="tag">Centred woodland rule</span><span class="tag">Twig emblem</span></div></figcaption></figure>
+      <figure class="iu"><div class="stage" style="background:linear-gradient(160deg,#E3E6D2,#EFE4CE)"><div class="mk-phone"><div class="scr"><span class="m"></span><div class="hi">Well, hello there.</div><h5>I'm Kora, #014</h5><span class="brw" data-br="vine" data-n="3" data-w="220"></span><div class="st">3 Companions · 2 countries · 1 star in the sky</div><div class="b">Follow my journey</div></div></div></div>
         <figcaption><b>Tap screen</b>The first screen after a tap. A dotted vine sits between the greeting and the journey stats; nothing else decorates it.<div class="uses"><span class="tag">Dotted vine &amp; leaf</span></div></figcaption></figure>
-      <figure class="iu"><div class="stage"><div class="mk-foot"><span class="wm" role="img" aria-label="the n'Om journey"></span><span style="font:italic 400 19px var(--font-display);color:var(--gold)">Kindness travels.</span><ul><li>Edition ledger</li><li>Tap guide</li><li>FAQ</li><li>Login</li><li>love@nomjourney.com</li></ul><svg viewBox="0 0 400 90" preserveAspectRatio="xMidYMax slice" id="footTrees"></svg></div></div>
+      <figure class="iu"><div class="stage"><div class="mk-foot"><span class="wm" role="img" aria-label="the n'Om journey"></span><span style="font:italic 400 19px var(--font-display);color:var(--gold)">Kindness travels.</span><ul><li>Privacy</li><li>Terms</li><li>Cookie preferences</li><li>Your privacy choices</li><li>Contact &amp; Depots</li></ul><svg viewBox="0 0 400 90" preserveAspectRatio="xMidYMax slice" id="footTrees"></svg></div></div>
         <figcaption><b>Site footer</b>The gentle treeline in soft Parchment closes the page on an Olive row. Links sit well above the trees.<div class="uses"><span class="tag">Gentle treeline horizon</span></div></figcaption></figure>
       <figure class="iu"><div class="stage" style="background:var(--parchment)"><div class="mk-load"><svg class="spin" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><circle cx="48" cy="48" r="40"/><circle cx="48" cy="48" r="34" stroke-dasharray="0.1 5"/><path d="M30 62 C40 54 50 44 62 32"/><path d="M42 52 c-6 -2 -9 -6 -9 -11 M52 42 c5 1 9 5 10 10"/><path d="M62 32 c3 -6 8 -8 12 -7 c-2 5 -7 8 -12 7z" fill="currentColor" fill-opacity=".3"/></svg><p>Finding where Kora has been…</p><div class="empty"><b>No stories yet</b><span>Every journey starts with one. Be the first to add yours.</span><br><span class="vine" data-br="vine" data-n="3" data-w="220"></span></div></div></div>
         <figcaption><b>Loading &amp; empty states</b>The twig emblem turns once every 14 seconds while content loads; empty states end on a dotted vine.<div class="uses"><span class="tag">Twig emblem</span><span class="tag">Dotted vine</span></div></figcaption></figure>
@@ -1477,8 +1513,8 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
   <div class="wrap">
     <div class="testi-head"><span class="orn-in" data-orn="laurel" aria-hidden="true"></span><div><h3 class="sub" id="h-testi" style="margin:0">Testimonials</h3><p>Fondamento quotes on Dusty plum · the Watercolor Dusk &amp; Wonder harmony</p></div><span class="orn-in flip" data-orn="laurel" aria-hidden="true"></span></div>
     <div class="testis">
-      <figure class="testi"><blockquote>I found Kora on a park bench with a note: you looked like you needed a friend. I did. Three weeks later I passed her to a nurse on my ward.</blockquote><figcaption><b>Steward of Kora #014</b>Bristol, England</figcaption></figure>
-      <figure class="testi"><blockquote>I'm not a crystals-and-incense person. But tapping that little figure and seeing it had been through four countries? I teared up in the café.</blockquote><figcaption><b>Steward of Sora #017</b>Byron Bay, Australia</figcaption></figure>
+      <figure class="testi"><blockquote>I found Kora on a park bench with a note: you looked like you needed a friend. I did. Three weeks later I passed her to a nurse on my ward.</blockquote><figcaption><b>Companion of Kora #014</b>Bristol, England</figcaption></figure>
+      <figure class="testi"><blockquote>I'm not a crystals-and-incense person. But tapping that little figure and seeing it had been through four countries? I teared up in the café.</blockquote><figcaption><b>Companion of Sora #017</b>Byron Bay, Australia</figcaption></figure>
       <figure class="testi"><blockquote>Our bookshop became a n'Om Depot last spring. Now strangers linger at the counter and tell each other why they're passing one on.</blockquote><figcaption><b>n'Om Depot partner</b>Asheville, North Carolina</figcaption></figure>
     </div>
     <p class="testi-note">Sample testimonials, written for layout only.</p>
@@ -1502,7 +1538,7 @@ dialog p{font-size:15.5px;color:var(--ink-soft)}
   <svg class="foot-trees" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMax slice" id="footTrees2" aria-hidden="true"></svg>
   <div class="wrap foot">
     <div><span class="wm" role="img" aria-label="the n'Om journey"></span><p>the n'Om journey · nomjourney.com · Kindness travels.</p></div>
-    <div><p>Questions about the brand: love@nomjourney.com</p><p>Brand guidelines v1.0 · December 2026</p></div>
+    <div><p>Questions about the brand: love@nomjourney.com</p><p>Brand guidelines v1.1 · December 2026 · aligned with platform spec V4</p></div>
   </div>
 </footer>
 </main>
@@ -1558,9 +1594,9 @@ $$('section.chapter').forEach(s=>secObs.observe(s));
 
 /* ---------- Hero switcher ---------- */
 const heroes=[
- {f:'hero-01-ink-forest',k:'Ink & wash illustration',h:'A global community to heal the planet.',s:'Spread the love. Handcrafted n’Oms, gifted from one person to the next.',c:'Woodland steward, ink line with teal and gold wash',alt:'Ink and watercolour illustration of a woman in a forest with a teal-hatted n’Om on her shoulder'},
+ {f:'hero-01-ink-forest',k:'Ink & wash illustration',h:'A global community to heal the planet.',s:'Spread the love. Handcrafted n’Oms, gifted from one person to the next.',c:'Woodland Companion, ink line with teal and gold wash',alt:'Ink and watercolour illustration of a woman in a forest with a teal-hatted n’Om on her shoulder'},
  {f:'hero-02-cafe-window',k:'Stories from the road',h:'Greetings, friend.',s:'A quiet table, a warm cup, and a purple n’Om keeping watch.',c:'Café window, morning light, Wandering clan n’Om',alt:'Woman sipping coffee at a café window beside a purple n’Om'},
- {f:'hero-03-cafe-journal',k:'The Story Hub',h:'Every n’Om carries a story.',s:'Write down why it came to you, and who it should meet next.',c:'Journalling in a plant-filled café, Flowing clan n’Om',alt:'Woman writing in a journal at a café table with a turquoise n’Om'},
+ {f:'hero-03-cafe-journal',k:'Stories',h:'Every n’Om carries a story.',s:'Write down why it came to you, and who it should meet next.',c:'Journalling in a plant-filled café, Flowing clan n’Om',alt:'Woman writing in a journal at a café table with a turquoise n’Om'},
  {f:'hero-04-market-friends',k:'n’Om Depots & gatherings',h:'Made to be given.',s:'Found at festivals and markets, never sold. Chosen for someone else.',c:'Woodland market, a table of n’Oms in every clan colour',alt:'Two women smiling over a table of colourful n’Om figures at an outdoor market'},
  {f:'hero-05-market-pair',k:'The first tap',h:'Well, hello there.',s:'The moment a n’Om changes hands, its journey starts again.',c:'Market stall, a n’Om passed between strangers',alt:'A woman and a man laughing as they look at a teal n’Om at a market stall'},
  {f:'hero-06-forest-light',k:'nomjourney.com',h:'Follow the journey.',s:'Every exchange lights a new star in the n’Om Night Sky.',c:'Misty forest, live-action match to the ink illustration',alt:'Smiling woman in a misty forest with a teal n’Om on her shoulder'},
@@ -1638,7 +1674,7 @@ $$('[data-copy]').forEach(b=>b.addEventListener('click',()=>copyText($('#'+b.dat
 const tone=[
  ['Wise','Grounded, unhurried, says more with less.','Preachy or lecturing.','Kindness is easier to pass on than to explain.','You need to be kinder to the people around you.','Mission copy, About'],
  ['Playful','Light on its feet, delighted by small things.','Childish or cutesy.','This little one has been to four countries and still won’t tell us its favourite.','Yay!! Your super cute gnome buddy is here!!!','Tap screen, n’Om profiles'],
- ['Supportive','Encouraging, always on the steward’s side.','Saccharine or pushy.','No rush. It will know when it’s time to move on.','Pass your n’Om on within 7 days to stay active!','Reminders, emails'],
+ ['Supportive','Encouraging, always on the Companion’s side.','Saccharine or pushy.','No rush. It will know when it’s time to move on.','Pass your n’Om on within 7 days to stay active!','Emails, the n’Om Passport'],
  ['Intuitive','Reflects questions back with care.','Fortune-telling or predictive.','What would change if you gave that worry away for a day?','The cards say great fortune is coming your way.','Ask a n’Om, card meanings'],
  ['Warm','Human, specific, close.','Corporate or transactional.','Hmm, the signal’s a little fuzzy. Try holding your phone a touch closer.','Error 0x41: NFC read failure. Please retry.','Errors, empty states'],
  ['Gently mischievous','A wink, never a smirk.','Snarky, sarcastic or spooky.','It moved your keys? Probably. They do that when you need a pause.','Mortal, you have been chosen by ancient forest magic.','Toasts, Easter eggs, merch']
@@ -1704,8 +1740,8 @@ const scale=[
  ['H4 · subheader','--fs-h4','IM Fell English italic · 22px / 1.2','sub',22,'Chapter three · The café table'],
  ['Pull quote','--fs-quote','Fondamento · 24–34px / 1.35','quote',30,'“Kindness is easier to pass on than to explain.”'],
  ['Lead body','--fs-lead','Barlow 400 · 20px / 1.6','body',20,'A n’Om is a symbol of kindness, connection and possibility.'],
- ['Standard body','--fs-body','Barlow 400 · 15–16px / 1.65','body',16,'Each physical n’Om is a handcrafted clay figure, freely given from one person to another. As it travels, the stories of why it was passed forward become part of a growing global tapestry of human goodness.'],
- ['Caption','--fs-caption','Barlow 500 · 13px / 1.5','body',13,'Kora #014 · gifted in Lagos · 3 stewards so far'],
+ ['Standard body','--fs-body','Barlow 400 · 15–16px / 1.65','body',16,'Each physical n’Om is a handcrafted wool, hemp or clay figure, freely given from one person to another. As it travels, the stories of why it was passed forward become part of a growing global tapestry of human goodness.'],
+ ['Caption','--fs-caption','Barlow 500 · 13px / 1.5','body',13,'Kora #014 · gifted in Lagos · 3 Companions so far'],
  ['Overline','--fs-overline','Barlow 600 · 12px · uppercase · +0.14em','over',12,'Stories from the road']
 ];
 $('#scale').innerHTML=scale.map(s=>{const st=s[3]==='display'?`font-family:var(--font-display);font-size:clamp(${Math.min(s[4],28)}px,${s[4]/12}vw,${s[4]}px);line-height:1.05;letter-spacing:-.015em`:s[3]==='sub'?'font:italic 400 22px/1.2 var(--font-display)':s[3]==='quote'?'font:400 clamp(24px,2.6vw,30px)/1.35 var(--font-quote)':s[3]==='over'?'font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase':`font-size:${s[4]}px;line-height:${s[4]>18?1.6:s[4]<14?1.5:1.65};font-weight:${s[4]===13?500:400};max-width:68ch`;
@@ -1881,6 +1917,25 @@ lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();lbS
 $('#hsFrame').addEventListener('click',e=>{if(e.target.closest('a')||(e.target.closest('button')&&e.target.closest('button').id!=='hsZoom'))return;openLB(hi)});
 $$('#gallery figure').forEach(f=>{const go=()=>openLB(+f.dataset.i);f.addEventListener('click',go);f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 }
+</script>
+<script>
+/* ---------- Example nav dropdowns (click, hover, keyboard, Esc) ---------- */
+(()=>{
+  const dds=[...document.querySelectorAll('.pnav .nav-dd')];
+  const set=(dd,open)=>{dd.classList.toggle('open',open);dd.querySelector('button').setAttribute('aria-expanded',open)};
+  const closeAll=except=>dds.forEach(d=>{if(d!==except)set(d,false)});
+  const hover=window.matchMedia('(hover:hover) and (pointer:fine)');
+  dds.forEach(dd=>{
+    const btn=dd.querySelector('button');
+    let byHover=false;
+    btn.addEventListener('click',e=>{e.stopPropagation();const o=byHover||!dd.classList.contains('open');byHover=false;closeAll(dd);set(dd,o)});
+    dd.addEventListener('mouseenter',()=>{if(hover.matches){closeAll(dd);set(dd,true);byHover=true}});
+    dd.addEventListener('mouseleave',()=>{if(hover.matches){set(dd,false);byHover=false}});
+    dd.addEventListener('focusout',e=>{if(!dd.contains(e.relatedTarget))set(dd,false)});
+    dd.addEventListener('keydown',e=>{if(e.key==='Escape'&&dd.classList.contains('open')){set(dd,false);btn.focus()}});
+  });
+  document.addEventListener('click',e=>{if(!e.target.closest('.pnav .nav-dd'))closeAll()});
+})();
 </script>
 </body>
 </html>
